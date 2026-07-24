@@ -1,0 +1,228 @@
+/* banner/swiper */
+
+.main_banner{}
+.main_banner .swiper-slide{
+
+    height: 800px;
+   
+    background-size: cover;
+    background-repeat: no-repeat center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+    
+}
+
+.main_banner .swiper-slide:nth-of-type(1){
+
+    background-image: url(https://images.pexels.com/photos/15491120/pexels-photo-15491120.jpeg);
+}
+.main_banner .swiper-slide:nth-of-type(2){
+
+    background-image: url(https://images.pexels.com/photos/16465591/pexels-photo-16465591.jpeg);
+}
+.main_banner .swiper-slide:nth-of-type(3){
+
+    background-image: url(https://images.pexels.com/photos/4459508/pexels-photo-4459508.jpeg);
+}
+.main_banner .swiper-slide:nth-of-type(4){
+
+    background-image: url(https://images.pexels.com/photos/283014/pexels-photo-283014.jpeg);
+}
+
+
+
+.main_banner h1{
+
+    font-size: 60px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+    color: #fff;
+    text-shadow: 1px 1px 0 #000;
+    font-family: 'PyeongchangPeace';
+
+    letter-spacing: 1px;
+}
+
+.main_banner p{
+
+    font-size: 22px;
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 0 #000;
+}
+
+.main_banner p > span{}
+
+
+/* sec_home_page */
+
+
+section > article {
+
+    padding: 100px 50px;
+}
+
+section img{
+
+    width: 100%;
+}
+
+.sec_home_page{}
+.sec_home_page h2{
+
+    text-align: center;
+    font-family: 'Cafe24Gowoonbam';
+    font-size: 40px;
+
+    margin-bottom: 30px;
+}
+
+.sec_home_page .card_list,.tab_list{
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+/* .sec_home_page .card_list .card */
+.card{
+
+    border: 1px solid #ccc;
+}
+
+.card figure{
+
+    height: 300px;
+    overflow: hidden;
+}
+.card figure img{
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.card .card_content{
+
+    padding: 25px;
+}
+
+.card .card_content .card_category{
+
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: #28794f;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+
+}
+
+.card .card_content h3{
+    font-weight: 500;
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.card .card_content .desc{
+
+    margin-bottom: 15px;
+}
+
+.card .card_content p{
+
+    margin-bottom: 5px;
+}
+
+.card .card_content p > span{}
+
+
+.card .card_content .btn_area{
+
+    text-align: center;
+}
+.card .card_content .btn_area .btn_detail{
+
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #111;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+
+.sec_category{
+
+  
+}
+
+.sec_category .category{
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+    margin-bottom: 50px;
+}
+
+/* a태그 =<Link><Link/> */
+.sec_category .category a{
+
+    position: relative;
+    width: 100%;
+    height: 250px;
+
+    overflow: hidden;
+}
+
+.sec_category .category a img{
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.sec_category .category a span{
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+
+    width: 100%;
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px 0;
+    color: #fff;
+    background-color: orangered;
+
+    transition: 0.3s;
+}
+
+.sec_category .category a:hover span{
+
+    bottom: 0;
+}
+
+.sec_category .btn_area{
+      text-align: center;
+}
+
+
+.sec_category .btn_area .btn_view{
+    display: inline-block;}
+
+
+
